@@ -9,9 +9,9 @@ Welcome to the beads wiki!
 
                     // Convert and download as image
                     Canvas2Image.saveAsPNG(canvas);
-                    $("#img-out").append(canvas);
+                    //$("#img-out").append(canvas);
                     // Clean up
-                    //document.body.removeChild(canvas);
+                    document.body.removeChild(canvas);
                 }
             });
         });
