@@ -1,4 +1,4 @@
-Welcome to the beads wiki!
+Welcome to the beads wiki!  
 ``
 (function() {
         $("#toImage").click(function() {
