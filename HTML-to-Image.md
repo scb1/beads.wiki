@@ -1,5 +1,5 @@
 Welcome to the beads wiki!  
-``
+```
 (function() {
         $("#toImage").click(function() {
             html2canvas($(".grid"), {
@@ -16,4 +16,4 @@ Welcome to the beads wiki!
             });
         });
     })();
-``
+```
